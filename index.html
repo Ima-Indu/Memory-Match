@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A stunning memory match card game with smooth animations and modern design">
+    <title>Memory Match - Test Your Memory!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1 class="game-title">Memory Match</h1>
+            <div class="stats-container">
+                <div class="stat-item">
+                    <span class="stat-label">Moves</span>
+                    <span class="stat-value" id="moves-count">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Time</span>
+                    <span class="stat-value" id="timer-display">0:00</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Best</span>
+                    <span class="stat-value" id="best-score">--</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="game-board" id="game-board">
+            <!-- Cards will be generated dynamically by JavaScript -->
+        </div>
+
+        <div class="controls">
+            <button class="btn btn-primary" id="start-btn">Start Game</button>
+            <button class="btn btn-secondary" id="reset-btn">Reset</button>
+        </div>
+    </div>
+
+    <!-- Victory Modal -->
+    <div class="modal-overlay" id="victory-modal">
+        <div class="modal-content">
+            <div class="victory-icon">🎉</div>
+            <h2 class="modal-title">Congratulations!</h2>
+            <p class="modal-message">You've matched all the cards!</p>
+            <div class="modal-stats">
+                <div class="modal-stat">
+                    <span class="modal-stat-label">Moves:</span>
+                    <span class="modal-stat-value" id="final-moves">0</span>
+                </div>
+                <div class="modal-stat">
+                    <span class="modal-stat-label">Time:</span>
+                    <span class="modal-stat-value" id="final-time">0:00</span>
+                </div>
+            </div>
+            <button class="btn btn-primary" id="play-again-btn">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
